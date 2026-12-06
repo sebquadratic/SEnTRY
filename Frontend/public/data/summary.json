@@ -13,7 +13,7 @@
       "total_count": 2000
     },
     {
-      "flagged_count": 3,
+      "flagged_count": 2,
       "key": "prompt_injection",
       "title": "Prompt Injection Detection",
       "total_count": 8
@@ -26,5 +26,5 @@
     }
   ],
   "scan_status": "ok",
-  "updated_at": "2026-12-06T12:42:18Z"
+  "updated_at": "2026-12-06T20:59:44Z"
 }

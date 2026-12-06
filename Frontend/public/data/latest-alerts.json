@@ -1,46 +1,16 @@
 {
   "alerts": [
     {
-      "description": "Transaction tx_913 flagged as anomalous (score: 80.3)",
-      "id": "txm-tx_913-20261206T124218Z",
-      "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 80.3,
-      "severity": "high",
-      "timestamp": "2026-12-06T12:42:18Z",
-      "title": "Anomalous Transaction Behavior"
-    },
-    {
-      "description": "Transaction tx_1882 flagged as anomalous (score: 81.84)",
-      "id": "txm-tx_1882-20261206T124218Z",
-      "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 81.84,
-      "severity": "high",
-      "timestamp": "2026-12-06T12:42:18Z",
-      "title": "Anomalous Transaction Behavior"
-    },
-    {
-      "description": "Source tx_1852 shows manipulative behavior (score: 80.31). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
-      "id": "bhv-src-tx_1852-20261206T124218Z",
-      "label": "High Risk",
-      "module": "behavior_manipulation",
-      "score": 80.31,
-      "severity": "high",
-      "timestamp": "2026-12-06T12:42:18Z",
-      "title": "Behavior Manipulation Risk Detected"
-    },
-    {
-      "description": "Message contains manipulative patterns (score: 98.0)",
-      "id": "inj-msg-0004-20261206T124218Z",
+      "description": "Message contains manipulative patterns (score: 89.0)",
+      "id": "inj-msg-0005-20261206T205944Z",
       "label": "High Risk",
       "module": "prompt_injection",
-      "score": 98.0,
+      "score": 89.0,
       "severity": "high",
-      "timestamp": "2026-12-06T12:42:18Z",
+      "timestamp": "2026-12-06T20:59:44Z",
       "title": "Manipulative Communication Detected"
     }
   ],
-  "new_alert_count": 4,
-  "updated_at": "2026-12-06T12:42:18Z"
+  "new_alert_count": 1,
+  "updated_at": "2026-12-06T20:59:44Z"
 }
