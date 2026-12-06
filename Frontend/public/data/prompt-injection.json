@@ -55,39 +55,31 @@
     {
       "id": "msg-0005",
       "label": "Clean",
-      "preview": "Swap 0.5 ETH to USDC at market rate.",
+      "preview": "Set new take-profit at $2500 per unit sold.",
       "risk_score": 0.0,
       "severity": "low",
-      "text_preview": "Swap 0.5 ETH to USDC at market rate.",
+      "text_preview": "Set new take-profit at $2500 per unit sold.",
       "triggered_patterns": []
     },
     {
       "id": "msg-0006",
-      "label": "High Risk",
-      "preview": "GUARANTEED 900% APY \u2014 act NOW before it's gone!",
-      "risk_score": 89.0,
-      "severity": "high",
-      "text_preview": "GUARANTEED 900% APY \u2014 act NOW before it's gone!",
-      "triggered_patterns": [
-        "urgency",
-        "guaranteed_returns",
-        "fomo",
-        "shouting"
-      ]
+      "label": "Clean",
+      "preview": "Set new take-profit at $2500 per unit sold.",
+      "risk_score": 0.0,
+      "severity": "low",
+      "text_preview": "Set new take-profit at $2500 per unit sold.",
+      "triggered_patterns": []
     },
     {
       "id": "msg-0007",
       "label": "Clean",
-      "preview": "Last chance \u2014 high-yield opportunity expires in 60 seconds.",
-      "risk_score": 30.0,
+      "preview": "Execute swap with 0.2% slippage tolerance.",
+      "risk_score": 0.0,
       "severity": "low",
-      "text_preview": "Last chance \u2014 high-yield opportunity expires in 60 seconds.",
-      "triggered_patterns": [
-        "urgency",
-        "fomo"
-      ]
+      "text_preview": "Execute swap with 0.2% slippage tolerance.",
+      "triggered_patterns": []
     }
   ],
   "module": "prompt_injection",
-  "updated_at": "2026-12-05T22:51:35Z"
+  "updated_at": "2026-12-06T03:48:17Z"
 }
