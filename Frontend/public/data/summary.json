@@ -7,7 +7,7 @@
       "total_count": 2000
     },
     {
-      "flagged_count": 214,
+      "flagged_count": 213,
       "key": "behavior_manipulation",
       "title": "Behavior Manipulation Scoring",
       "total_count": 2000
@@ -26,5 +26,5 @@
     }
   ],
   "scan_status": "ok",
-  "updated_at": "2026-12-08T12:41:53Z"
+  "updated_at": "2026-12-08T23:49:56Z"
 }
