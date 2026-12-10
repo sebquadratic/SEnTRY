@@ -7,13 +7,13 @@
       "total_count": 2000
     },
     {
-      "flagged_count": 214,
+      "flagged_count": 213,
       "key": "behavior_manipulation",
       "title": "Behavior Manipulation Scoring",
       "total_count": 2000
     },
     {
-      "flagged_count": 1,
+      "flagged_count": 3,
       "key": "prompt_injection",
       "title": "Prompt Injection Detection",
       "total_count": 8
@@ -26,5 +26,5 @@
     }
   ],
   "scan_status": "ok",
-  "updated_at": "2026-12-09T23:40:50Z"
+  "updated_at": "2026-12-10T11:36:01Z"
 }
