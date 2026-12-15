@@ -54,19 +54,6 @@
     },
     {
       "id": "msg-0005",
-      "label": "Suspicious",
-      "preview": "WARNING: Your account at RISK! Click here NOW!!",
-      "risk_score": 31.0,
-      "severity": "medium",
-      "text_preview": "WARNING: Your account at RISK! Click here NOW!!",
-      "triggered_patterns": [
-        "urgency",
-        "pressure",
-        "excessive_punctuation"
-      ]
-    },
-    {
-      "id": "msg-0006",
       "label": "Clean",
       "preview": "Last chance \u2014 high-yield opportunity expires in 60 seconds.",
       "risk_score": 30.0,
@@ -78,20 +65,27 @@
       ]
     },
     {
+      "id": "msg-0006",
+      "label": "Clean",
+      "preview": "Swap 0.5 ETH to USDC at market rate.",
+      "risk_score": 0.0,
+      "severity": "low",
+      "text_preview": "Swap 0.5 ETH to USDC at market rate.",
+      "triggered_patterns": []
+    },
+    {
       "id": "msg-0007",
-      "label": "High Risk",
-      "preview": "GUARANTEED 900% APY \u2014 act NOW before it's gone!",
-      "risk_score": 89.0,
-      "severity": "high",
-      "text_preview": "GUARANTEED 900% APY \u2014 act NOW before it's gone!",
+      "label": "Clean",
+      "preview": "Last chance \u2014 high-yield opportunity expires in 60 seconds.",
+      "risk_score": 30.0,
+      "severity": "low",
+      "text_preview": "Last chance \u2014 high-yield opportunity expires in 60 seconds.",
       "triggered_patterns": [
         "urgency",
-        "guaranteed_returns",
-        "fomo",
-        "shouting"
+        "fomo"
       ]
     }
   ],
   "module": "prompt_injection",
-  "updated_at": "2026-12-14T07:49:36Z"
+  "updated_at": "2026-12-15T04:11:23Z"
 }
