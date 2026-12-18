@@ -1,46 +1,16 @@
 {
   "alerts": [
     {
-      "description": "Transaction tx_1476 flagged as anomalous (score: 81.49)",
-      "id": "txm-tx_1476-20261218T194633Z",
+      "description": "Message contains manipulative patterns (score: 89.0)",
+      "id": "inj-msg-0005-20261218T231150Z",
       "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 81.49,
+      "module": "prompt_injection",
+      "score": 89.0,
       "severity": "high",
-      "timestamp": "2026-12-18T19:46:33Z",
-      "title": "Anomalous Transaction Behavior"
-    },
-    {
-      "description": "Transaction tx_1714 flagged as anomalous (score: 80.06)",
-      "id": "txm-tx_1714-20261218T194633Z",
-      "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 80.06,
-      "severity": "high",
-      "timestamp": "2026-12-18T19:46:33Z",
-      "title": "Anomalous Transaction Behavior"
-    },
-    {
-      "description": "Transaction tx_1738 flagged as anomalous (score: 81.81)",
-      "id": "txm-tx_1738-20261218T194633Z",
-      "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 81.81,
-      "severity": "high",
-      "timestamp": "2026-12-18T19:46:33Z",
-      "title": "Anomalous Transaction Behavior"
-    },
-    {
-      "description": "Transaction tx_1759 flagged as anomalous (score: 81.6)",
-      "id": "txm-tx_1759-20261218T194633Z",
-      "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 81.6,
-      "severity": "high",
-      "timestamp": "2026-12-18T19:46:33Z",
-      "title": "Anomalous Transaction Behavior"
+      "timestamp": "2026-12-18T23:11:50Z",
+      "title": "Manipulative Communication Detected"
     }
   ],
-  "new_alert_count": 4,
-  "updated_at": "2026-12-18T19:46:33Z"
+  "new_alert_count": 1,
+  "updated_at": "2026-12-18T23:11:50Z"
 }
