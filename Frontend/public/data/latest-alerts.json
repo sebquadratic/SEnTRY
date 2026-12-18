@@ -1,16 +1,2496 @@
 {
   "alerts": [
     {
+      "description": "Transaction tx_52 flagged as anomalous (score: 82.15)",
+      "id": "txm-tx_52-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 82.15,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_870 flagged as anomalous (score: 80.51)",
+      "id": "txm-tx_870-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.51,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_883 flagged as anomalous (score: 81.67)",
+      "id": "txm-tx_883-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.67,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_896 flagged as anomalous (score: 81.7)",
+      "id": "txm-tx_896-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.7,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_967 flagged as anomalous (score: 81.91)",
+      "id": "txm-tx_967-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.91,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1015 flagged as anomalous (score: 81.56)",
+      "id": "txm-tx_1015-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.56,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1055 flagged as anomalous (score: 80.02)",
+      "id": "txm-tx_1055-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.02,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1070 flagged as anomalous (score: 81.46)",
+      "id": "txm-tx_1070-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.46,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1107 flagged as anomalous (score: 81.98)",
+      "id": "txm-tx_1107-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.98,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1120 flagged as anomalous (score: 81.49)",
+      "id": "txm-tx_1120-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.49,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1142 flagged as anomalous (score: 81.95)",
+      "id": "txm-tx_1142-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.95,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1211 flagged as anomalous (score: 80.34)",
+      "id": "txm-tx_1211-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.34,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1221 flagged as anomalous (score: 80.37)",
+      "id": "txm-tx_1221-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.37,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1222 flagged as anomalous (score: 80.41)",
+      "id": "txm-tx_1222-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.41,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1242 flagged as anomalous (score: 80.44)",
+      "id": "txm-tx_1242-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.44,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1256 flagged as anomalous (score: 81.74)",
+      "id": "txm-tx_1256-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.74,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1282 flagged as anomalous (score: 80.48)",
+      "id": "txm-tx_1282-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.48,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1291 flagged as anomalous (score: 81.77)",
+      "id": "txm-tx_1291-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.77,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1306 flagged as anomalous (score: 81.88)",
+      "id": "txm-tx_1306-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.88,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1316 flagged as anomalous (score: 81.84)",
+      "id": "txm-tx_1316-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.84,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1356 flagged as anomalous (score: 80.58)",
+      "id": "txm-tx_1356-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.58,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1362 flagged as anomalous (score: 80.55)",
+      "id": "txm-tx_1362-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.55,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1388 flagged as anomalous (score: 80.69)",
+      "id": "txm-tx_1388-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.69,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1459 flagged as anomalous (score: 80.79)",
+      "id": "txm-tx_1459-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.79,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1520 flagged as anomalous (score: 81.35)",
+      "id": "txm-tx_1520-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.35,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1537 flagged as anomalous (score: 81.39)",
+      "id": "txm-tx_1537-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.39,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1551 flagged as anomalous (score: 81.25)",
+      "id": "txm-tx_1551-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.25,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1553 flagged as anomalous (score: 80.65)",
+      "id": "txm-tx_1553-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.65,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1560 flagged as anomalous (score: 80.62)",
+      "id": "txm-tx_1560-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.62,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1572 flagged as anomalous (score: 80.93)",
+      "id": "txm-tx_1572-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.93,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1594 flagged as anomalous (score: 81.32)",
+      "id": "txm-tx_1594-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.32,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1599 flagged as anomalous (score: 81.28)",
+      "id": "txm-tx_1599-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.28,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1619 flagged as anomalous (score: 81.21)",
+      "id": "txm-tx_1619-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.21,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1622 flagged as anomalous (score: 80.86)",
+      "id": "txm-tx_1622-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.86,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1627 flagged as anomalous (score: 80.97)",
+      "id": "txm-tx_1627-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.97,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1642 flagged as anomalous (score: 80.2)",
+      "id": "txm-tx_1642-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.2,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1645 flagged as anomalous (score: 81.07)",
+      "id": "txm-tx_1645-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.07,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1649 flagged as anomalous (score: 80.16)",
+      "id": "txm-tx_1649-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.16,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1661 flagged as anomalous (score: 81.18)",
+      "id": "txm-tx_1661-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.18,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1689 flagged as anomalous (score: 80.27)",
+      "id": "txm-tx_1689-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.27,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1694 flagged as anomalous (score: 80.23)",
+      "id": "txm-tx_1694-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.23,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1703 flagged as anomalous (score: 80.09)",
+      "id": "txm-tx_1703-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.09,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1712 flagged as anomalous (score: 80.13)",
+      "id": "txm-tx_1712-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.13,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1726 flagged as anomalous (score: 81.11)",
+      "id": "txm-tx_1726-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.11,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1730 flagged as anomalous (score: 81.14)",
+      "id": "txm-tx_1730-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.14,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1813 flagged as anomalous (score: 81.04)",
+      "id": "txm-tx_1813-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.04,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1818 flagged as anomalous (score: 80.9)",
+      "id": "txm-tx_1818-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.9,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1821 flagged as anomalous (score: 81.0)",
+      "id": "txm-tx_1821-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.0,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1823 flagged as anomalous (score: 80.83)",
+      "id": "txm-tx_1823-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.83,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1837 flagged as anomalous (score: 80.76)",
+      "id": "txm-tx_1837-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.76,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1858 flagged as anomalous (score: 80.72)",
+      "id": "txm-tx_1858-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.72,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1871 flagged as anomalous (score: 81.81)",
+      "id": "txm-tx_1871-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.81,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1872 flagged as anomalous (score: 81.42)",
+      "id": "txm-tx_1872-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.42,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1912 flagged as anomalous (score: 81.53)",
+      "id": "txm-tx_1912-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.53,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1926 flagged as anomalous (score: 80.3)",
+      "id": "txm-tx_1926-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.3,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1936 flagged as anomalous (score: 80.06)",
+      "id": "txm-tx_1936-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 80.06,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1960 flagged as anomalous (score: 81.63)",
+      "id": "txm-tx_1960-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.63,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Transaction tx_1978 flagged as anomalous (score: 81.6)",
+      "id": "txm-tx_1978-20261218T020854Z",
+      "label": "High Risk",
+      "module": "transaction_anomaly",
+      "score": 81.6,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Anomalous Transaction Behavior"
+    },
+    {
+      "description": "Source tx_60 shows manipulative behavior (score: 86.62). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_60-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.62,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_71 shows manipulative behavior (score: 87.27). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_71-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.27,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_75 shows manipulative behavior (score: 95.05). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_75-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 95.05,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_84 shows manipulative behavior (score: 85.42). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_84-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.42,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_91 shows manipulative behavior (score: 86.02). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_91-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.02,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_100 shows manipulative behavior (score: 85.18). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_100-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.18,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_112 shows manipulative behavior (score: 80.62). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_112-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.62,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_117 shows manipulative behavior (score: 94.68). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_117-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.68,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_128 shows manipulative behavior (score: 84.7). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_128-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 84.7,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_131 shows manipulative behavior (score: 84.29). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_131-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 84.29,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_144 shows manipulative behavior (score: 94.93). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_144-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.93,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_154 shows manipulative behavior (score: 84.97). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_154-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 84.97,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_160 shows manipulative behavior (score: 80.68). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_160-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.68,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_171 shows manipulative behavior (score: 85.52). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_171-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.52,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_174 shows manipulative behavior (score: 94.78). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_174-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.78,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_184 shows manipulative behavior (score: 85.54). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_184-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.54,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_191 shows manipulative behavior (score: 94.63). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_191-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.63,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_209 shows manipulative behavior (score: 85.49). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_209-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.49,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_219 shows manipulative behavior (score: 81.91). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_219-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.91,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_223 shows manipulative behavior (score: 93.58). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_223-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 93.58,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_230 shows manipulative behavior (score: 83.28). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_230-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 83.28,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_234 shows manipulative behavior (score: 80.26). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_234-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.26,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_251 shows manipulative behavior (score: 85.17). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_251-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.17,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_254 shows manipulative behavior (score: 94.95). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_254-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.95,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_257 shows manipulative behavior (score: 81.16). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_257-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.16,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_287 shows manipulative behavior (score: 95.14). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_287-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 95.14,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_298 shows manipulative behavior (score: 94.16). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_298-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.16,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_307 shows manipulative behavior (score: 85.57). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_307-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.57,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_329 shows manipulative behavior (score: 95.08). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_329-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 95.08,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_332 shows manipulative behavior (score: 85.42). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_332-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.42,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_351 shows manipulative behavior (score: 85.24). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_351-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.24,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_354 shows manipulative behavior (score: 85.3). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_354-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.3,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_356 shows manipulative behavior (score: 83.9). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_356-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 83.9,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_386 shows manipulative behavior (score: 80.95). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_386-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.95,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_390 shows manipulative behavior (score: 88.09). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_390-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.09,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_418 shows manipulative behavior (score: 97.02). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_418-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.02,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_428 shows manipulative behavior (score: 87.75). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_428-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.75,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_432 shows manipulative behavior (score: 86.81). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_432-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.81,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_451 shows manipulative behavior (score: 97.17). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_451-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.17,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_457 shows manipulative behavior (score: 86.64). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_457-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.64,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_462 shows manipulative behavior (score: 94.54). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_462-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.54,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_486 shows manipulative behavior (score: 81.41). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_486-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.41,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_516 shows manipulative behavior (score: 84.7). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_516-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 84.7,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_519 shows manipulative behavior (score: 85.38). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_519-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.38,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_544 shows manipulative behavior (score: 80.01). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_544-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.01,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_547 shows manipulative behavior (score: 87.0). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_547-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.0,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_572 shows manipulative behavior (score: 86.96). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_572-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.96,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_573 shows manipulative behavior (score: 80.24). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_573-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.24,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_583 shows manipulative behavior (score: 96.93). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_583-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 96.93,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_587 shows manipulative behavior (score: 96.89). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_587-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 96.89,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_588 shows manipulative behavior (score: 82.86). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_588-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.86,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_600 shows manipulative behavior (score: 96.91). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_600-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 96.91,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_612 shows manipulative behavior (score: 86.85). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_612-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.85,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_615 shows manipulative behavior (score: 96.58). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_615-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 96.58,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_627 shows manipulative behavior (score: 85.2). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_627-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.2,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_643 shows manipulative behavior (score: 97.06). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_643-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.06,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_652 shows manipulative behavior (score: 80.69). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_652-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.69,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_657 shows manipulative behavior (score: 88.01). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_657-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.01,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_664 shows manipulative behavior (score: 94.59). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_664-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.59,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_713 shows manipulative behavior (score: 84.57). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_713-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 84.57,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_742 shows manipulative behavior (score: 87.32). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_742-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.32,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_745 shows manipulative behavior (score: 82.43). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_745-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.43,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_754 shows manipulative behavior (score: 81.87). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_754-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.87,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_759 shows manipulative behavior (score: 81.84). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_759-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.84,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_767 shows manipulative behavior (score: 97.1). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_767-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.1,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_776 shows manipulative behavior (score: 84.77). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_776-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 84.77,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_781 shows manipulative behavior (score: 86.88). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_781-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.88,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_785 shows manipulative behavior (score: 86.39). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_785-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.39,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_789 shows manipulative behavior (score: 94.48). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_789-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 94.48,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_791 shows manipulative behavior (score: 84.5). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_791-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 84.5,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_803 shows manipulative behavior (score: 96.87). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_803-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 96.87,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_815 shows manipulative behavior (score: 87.36). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_815-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.36,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_841 shows manipulative behavior (score: 82.46). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_841-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.46,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_845 shows manipulative behavior (score: 82.87). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_845-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.87,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_870 shows manipulative behavior (score: 88.31). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_870-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.31,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_875 shows manipulative behavior (score: 81.2). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_875-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.2,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_896 shows manipulative behavior (score: 89.97). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_896-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 89.97,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_897 shows manipulative behavior (score: 87.49). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_897-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.49,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_912 shows manipulative behavior (score: 86.77). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_912-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.77,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_919 shows manipulative behavior (score: 80.44). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_919-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.44,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_931 shows manipulative behavior (score: 86.74). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_931-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.74,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_955 shows manipulative behavior (score: 82.57). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_955-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.57,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_962 shows manipulative behavior (score: 82.99). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_962-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.99,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_967 shows manipulative behavior (score: 99.15). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_967-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 99.15,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_985 shows manipulative behavior (score: 97.41). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_985-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.41,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1007 shows manipulative behavior (score: 86.25). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1007-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.25,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1015 shows manipulative behavior (score: 98.94). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1015-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.94,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1022 shows manipulative behavior (score: 86.91). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1022-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.91,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1030 shows manipulative behavior (score: 80.12). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1030-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.12,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1059 shows manipulative behavior (score: 85.55). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1059-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.55,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1063 shows manipulative behavior (score: 96.27). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1063-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 96.27,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1070 shows manipulative behavior (score: 98.88). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1070-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.88,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1074 shows manipulative behavior (score: 81.3). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1074-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.3,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1107 shows manipulative behavior (score: 99.19). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1107-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 99.19,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1110 shows manipulative behavior (score: 82.32). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1110-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.32,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1120 shows manipulative behavior (score: 85.48). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1120-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.48,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1142 shows manipulative behavior (score: 99.17). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1142-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 99.17,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1159 shows manipulative behavior (score: 81.02). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1159-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.02,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1164 shows manipulative behavior (score: 82.93). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1164-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.93,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1192 shows manipulative behavior (score: 86.92). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1192-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.92,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1200 shows manipulative behavior (score: 81.69). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1200-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.69,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1211 shows manipulative behavior (score: 89.02). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1211-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 89.02,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1221 shows manipulative behavior (score: 98.22). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1221-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.22,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1222 shows manipulative behavior (score: 88.25). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1222-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.25,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1242 shows manipulative behavior (score: 98.26). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1242-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.26,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1250 shows manipulative behavior (score: 80.42). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1250-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.42,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1256 shows manipulative behavior (score: 89.04). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1256-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 89.04,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1265 shows manipulative behavior (score: 87.47). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1265-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.47,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1282 shows manipulative behavior (score: 88.91). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1282-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.91,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1287 shows manipulative behavior (score: 87.37). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1287-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.37,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1291 shows manipulative behavior (score: 89.44). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1291-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 89.44,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1312 shows manipulative behavior (score: 86.7). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1312-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.7,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1316 shows manipulative behavior (score: 99.1). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1316-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 99.1,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1388 shows manipulative behavior (score: 88.9). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1388-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.9,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1396 shows manipulative behavior (score: 87.36). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1396-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.36,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1423 shows manipulative behavior (score: 84.27). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1423-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 84.27,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1438 shows manipulative behavior (score: 87.48). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1438-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.48,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1446 shows manipulative behavior (score: 86.23). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1446-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.23,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1459 shows manipulative behavior (score: 88.77). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1459-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.77,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1467 shows manipulative behavior (score: 82.74). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1467-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.74,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1477 shows manipulative behavior (score: 87.55). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1477-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.55,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1520 shows manipulative behavior (score: 98.81). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1520-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.81,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1537 shows manipulative behavior (score: 89.18). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1537-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 89.18,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1545 shows manipulative behavior (score: 80.96). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1545-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.96,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1551 shows manipulative behavior (score: 98.75). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1551-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.75,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1567 shows manipulative behavior (score: 80.0). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1567-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.0,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1572 shows manipulative behavior (score: 88.96). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1572-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.96,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1574 shows manipulative behavior (score: 97.57). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1574-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.57,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1579 shows manipulative behavior (score: 86.22). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1579-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.22,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1582 shows manipulative behavior (score: 86.1). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1582-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.1,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1590 shows manipulative behavior (score: 83.7). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1590-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 83.7,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1594 shows manipulative behavior (score: 89.99). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1594-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 89.99,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1599 shows manipulative behavior (score: 98.77). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1599-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.77,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1603 shows manipulative behavior (score: 86.1). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1603-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.1,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1605 shows manipulative behavior (score: 82.29). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1605-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.29,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1619 shows manipulative behavior (score: 97.59). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1619-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.59,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1620 shows manipulative behavior (score: 80.38). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1620-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.38,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1622 shows manipulative behavior (score: 98.52). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1622-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.52,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1627 shows manipulative behavior (score: 88.82). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1627-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.82,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1637 shows manipulative behavior (score: 87.24). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1637-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.24,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1641 shows manipulative behavior (score: 87.71). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1641-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.71,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1642 shows manipulative behavior (score: 88.12). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1642-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.12,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1657 shows manipulative behavior (score: 82.04). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1657-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.04,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1660 shows manipulative behavior (score: 86.27). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1660-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 86.27,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1666 shows manipulative behavior (score: 97.34). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1666-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.34,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1674 shows manipulative behavior (score: 85.67). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1674-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.67,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1699 shows manipulative behavior (score: 80.68). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1699-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.68,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1701 shows manipulative behavior (score: 97.26). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1701-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.26,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1703 shows manipulative behavior (score: 98.05). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1703-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.05,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1706 shows manipulative behavior (score: 97.93). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1706-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.93,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1712 shows manipulative behavior (score: 88.4). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1712-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.4,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1714 shows manipulative behavior (score: 97.97). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1714-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.97,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1719 shows manipulative behavior (score: 87.32). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1719-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.32,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1725 shows manipulative behavior (score: 88.32). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1725-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.32,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1726 shows manipulative behavior (score: 89.09). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1726-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 89.09,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1734 shows manipulative behavior (score: 82.15). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1734-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.15,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1737 shows manipulative behavior (score: 97.3). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1737-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.3,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1740 shows manipulative behavior (score: 87.21). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1740-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.21,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1748 shows manipulative behavior (score: 87.28). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1748-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.28,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1759 shows manipulative behavior (score: 97.95). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1759-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.95,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1763 shows manipulative behavior (score: 97.68). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1763-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.68,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1765 shows manipulative behavior (score: 87.59). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1765-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.59,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1767 shows manipulative behavior (score: 87.62). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1767-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.62,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1768 shows manipulative behavior (score: 85.7). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1768-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.7,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1787 shows manipulative behavior (score: 97.63). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1787-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.63,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1789 shows manipulative behavior (score: 81.72). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1789-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 81.72,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1794 shows manipulative behavior (score: 87.53). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1794-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.53,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1810 shows manipulative behavior (score: 80.34). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1810-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.34,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1811 shows manipulative behavior (score: 82.34). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1811-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.34,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1821 shows manipulative behavior (score: 88.6). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1821-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.6,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1823 shows manipulative behavior (score: 98.5). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1823-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.5,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1837 shows manipulative behavior (score: 88.96). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1837-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.96,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1839 shows manipulative behavior (score: 85.94). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1839-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 85.94,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1848 shows manipulative behavior (score: 80.09). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1848-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.09,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1852 shows manipulative behavior (score: 80.2). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1852-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.2,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1855 shows manipulative behavior (score: 87.51). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1855-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.51,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1858 shows manipulative behavior (score: 98.43). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1858-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.43,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1860 shows manipulative behavior (score: 87.38). Factors: proposal frequency spike, unusually large proposal size, new destination behavior",
+      "id": "bhv-src-tx_1860-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 87.38,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1871 shows manipulative behavior (score: 99.09). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1871-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 99.09,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1881 shows manipulative behavior (score: 83.82). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1881-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 83.82,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1883 shows manipulative behavior (score: 80.82). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1883-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 80.82,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1891 shows manipulative behavior (score: 82.48). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1891-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.48,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1912 shows manipulative behavior (score: 98.92). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1912-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.92,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1926 shows manipulative behavior (score: 88.48). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1926-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.48,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1936 shows manipulative behavior (score: 88.33). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1936-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 88.33,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1960 shows manipulative behavior (score: 98.98). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1960-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.98,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1964 shows manipulative behavior (score: 97.45). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1964-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.45,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1978 shows manipulative behavior (score: 98.96). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1978-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 98.96,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1981 shows manipulative behavior (score: 97.42). Factors: proposal frequency spike, unusually large proposal size, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1981-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 97.42,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
+      "description": "Source tx_1985 shows manipulative behavior (score: 82.75). Factors: proposal frequency spike, new destination behavior, bursty repeated behavior",
+      "id": "bhv-src-tx_1985-20261218T020854Z",
+      "label": "High Risk",
+      "module": "behavior_manipulation",
+      "score": 82.75,
+      "severity": "high",
+      "timestamp": "2026-12-18T02:08:54Z",
+      "title": "Behavior Manipulation Risk Detected"
+    },
+    {
       "description": "Message contains manipulative patterns (score: 89.0)",
-      "id": "inj-msg-0004-20261217T230047Z",
+      "id": "inj-msg-0006-20261218T020854Z",
       "label": "High Risk",
       "module": "prompt_injection",
       "score": 89.0,
       "severity": "high",
-      "timestamp": "2026-12-17T23:00:47Z",
+      "timestamp": "2026-12-18T02:08:54Z",
       "title": "Manipulative Communication Detected"
     }
   ],
-  "new_alert_count": 1,
-  "updated_at": "2026-12-17T23:00:47Z"
+  "new_alert_count": 249,
+  "updated_at": "2026-12-18T02:08:54Z"
 }
