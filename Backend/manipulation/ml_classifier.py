@@ -1,9 +1,10 @@
-import joblib
 import os
-import pandas as pd
 import warnings
 
-# Suppress sklearn warnings for missing feature names during inference 
+import joblib
+import pandas as pd
+
+# Suppress sklearn warnings for missing feature names during inference
 warnings.filterwarnings("ignore", category=UserWarning)
 
 MODEL_PATH = os.path.join(os.path.dirname(__file__), "rf_classifier.pkl")
@@ -26,7 +27,7 @@ def predict(snapshot) -> str:
     global _model
     if not _model:
         load_model()
-        
+
     if not _model:
         return "N/A (Untrained)"
 
@@ -41,7 +42,7 @@ def predict(snapshot) -> str:
             "frequency_spike_score": snapshot.frequency_spike_score or 0,
             "size_spike_score": snapshot.size_spike_score or 0
         }])
-        
+
         return _model.predict(df)[0]
     except Exception as e:
         print(f"ML Inference error: {e}")

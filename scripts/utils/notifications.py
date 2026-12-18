@@ -2,11 +2,10 @@
 Email and notification services for S.E.N.T.R.Y. alerts.
 Provides a clean interface for sending alerts via email and webhooks.
 """
-import os
 import logging
+import os
 import time
-from typing import List, Dict, Any, Optional
-
+from typing import Any, Dict, List, Optional
 
 logger = logging.getLogger(__name__)
 
@@ -14,7 +13,7 @@ logger = logging.getLogger(__name__)
 class EmailNotificationService:
     """
     Handles sending email alerts.
-    
+
     Credentials are provided via environment variables:
     - SENTRY_EMAIL_PROVIDER: 'smtp' or 'sendgrid' (default: 'smtp')
     - SENTRY_SMTP_HOST: SMTP server hostname
@@ -50,10 +49,10 @@ class EmailNotificationService:
     def send_alert_email(self, alert: Dict[str, Any]) -> bool:
         """
         Send an alert email.
-        
+
         Args:
             alert: Alert dict with id, module, title, description, severity, score, etc.
-        
+
         Returns:
             True if email sent successfully, False otherwise
         """
@@ -76,10 +75,10 @@ class EmailNotificationService:
     def send_batch_alerts(self, alerts: List[Dict[str, Any]]) -> int:
         """
         Send multiple alerts.
-        
+
         Args:
             alerts: List of alert dicts
-        
+
         Returns:
             Number of alerts successfully sent
         """
@@ -102,18 +101,18 @@ class EmailNotificationService:
   <body style="font-family: monospace; background: #000; color: #94a3b8; padding: 20px;">
     <div style="border-left: 4px solid {severity_color}; padding-left: 16px;">
       <h2 style="color: {severity_color}; margin-top: 0;">{alert.get('title', 'Alert')}</h2>
-      
+
       <p><strong>Module:</strong> {alert.get('module', 'unknown')}</p>
       <p><strong>Severity:</strong> <span style="color: {severity_color};">{alert.get('severity', 'unknown').upper()}</span></p>
       <p><strong>Score:</strong> <span style="color: {severity_color};">{alert.get('score', 0)}/100</span></p>
       <p><strong>Label:</strong> {alert.get('label', 'Unknown')}</p>
       <p><strong>Timestamp:</strong> {alert.get('timestamp', 'unknown')}</p>
-      
+
       <hr style="border: none; border-top: 1px solid #1e293b; margin: 20px 0;">
-      
+
       <p><strong>Description:</strong></p>
       <p>{alert.get('description', 'No description available.')}</p>
-      
+
       <hr style="border: none; border-top: 1px solid #1e293b; margin: 20px 0;">
       <p style="font-size: 12px; color: #475569;">
         This is an automated S.E.N.T.R.Y. alert. Do not reply to this email.
@@ -127,8 +126,8 @@ class EmailNotificationService:
         """Send email via SMTP (Gmail, Amazon SES, etc.)."""
         try:
             import smtplib
-            from email.mime.text import MIMEText
             from email.mime.multipart import MIMEMultipart
+            from email.mime.text import MIMEText
 
             msg = MIMEMultipart("alternative")
             msg["Subject"] = subject
@@ -158,7 +157,7 @@ class EmailNotificationService:
                 "Authorization": f"Bearer {self.api_key}",
                 "Content-Type": "application/json",
             }
-            data = {
+            data: Dict[str, Any] = {
                 "personalizations": [{"to": [{"email": email} for email in self.to_emails]}],
                 "from": {"email": self.from_email},
                 "subject": subject,
@@ -178,7 +177,7 @@ class EmailNotificationService:
 class WebhookNotificationService:
     """
     Handles sending alerts to webhook endpoints (Discord, Slack, etc.).
-    
+
     Webhook URLs provided via:
     - SENTRY_WEBHOOK_URL: Webhook endpoint URL
     """
@@ -357,15 +356,15 @@ class WebhookNotificationService:
     def send_alert_webhook(self, alert: Dict[str, Any]) -> bool:
         """
         Send alert to webhook.
-        
+
         Args:
             alert: Alert dict
-        
+
         Returns:
             True if webhook called successfully
         """
         if not self.enabled:
-            logger.debug(f"Webhook notifications disabled")
+            logger.debug("Webhook notifications disabled")
             return False
 
         try:
@@ -489,12 +488,12 @@ def send_notifications(
 ) -> Dict[str, int]:
     """
     Send notifications for a batch of alerts.
-    
+
     Args:
         alerts: List of alert dicts
         email_enabled: Whether to attempt email sending
         webhook_enabled: Whether to attempt webhook sending
-    
+
     Returns:
         Dict with counts of sent notifications
     """

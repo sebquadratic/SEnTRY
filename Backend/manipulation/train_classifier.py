@@ -1,10 +1,11 @@
+import os
+import sqlite3
+
+import joblib
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.model_selection import train_test_split
 from sklearn.metrics import classification_report
-import joblib
-import sqlite3
-import os
+from sklearn.model_selection import train_test_split
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "manipulation.db")
 MODEL_PATH = os.path.join(os.path.dirname(__file__), "rf_classifier.pkl")
@@ -14,14 +15,14 @@ def train_model():
     conn = sqlite3.connect(DB_PATH)
     # Join features with their evaluated deterministic labels to bootstrap the model
     query = """
-    SELECT 
-        f.interaction_count, f.success_rate, f.mean_size, f.size_std, 
-        f.unique_destinations, f.destination_concentration, 
-        f.frequency_spike_score, f.size_spike_score, 
+    SELECT
+        f.interaction_count, f.success_rate, f.mean_size, f.size_std,
+        f.unique_destinations, f.destination_concentration,
+        f.frequency_spike_score, f.size_spike_score,
         s.risk_label
     FROM source_feature_snapshots f
-    JOIN source_risk_scores s 
-      ON f.source_id = s.source_id 
+    JOIN source_risk_scores s
+      ON f.source_id = s.source_id
       AND f.window_name = s.window_name
     """
     df = pd.read_sql_query(query, conn)

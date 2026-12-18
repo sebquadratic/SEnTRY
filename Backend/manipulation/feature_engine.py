@@ -1,7 +1,9 @@
-from sqlalchemy.orm import Session
-from datetime import datetime, timedelta, timezone
-from collections import Counter
 import statistics
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+
+from sqlalchemy.orm import Session
+
 from manipulation import models
 
 WINDOWS = {
@@ -23,7 +25,7 @@ def recompute_features(db: Session):
     for source in sources:
         for w_name, w_delta in WINDOWS.items():
             start_time = now - w_delta
-            
+
             # 1. Fetch current window events
             curr_events = db.query(models.InteractionEvent).filter(
                 models.InteractionEvent.source_id == source.id,
@@ -57,7 +59,7 @@ def recompute_features(db: Session):
             # Destination metrics
             dests = [e.destination_address for e in curr_events if e.destination_address]
             unique_destinations = len(set(dests))
-            
+
             dest_counts = Counter(dests)
             max_dest_count = max(dest_counts.values()) if dest_counts else 0
             destination_concentration = max_dest_count / interaction_count if interaction_count > 0 else 0.0
@@ -88,10 +90,10 @@ def recompute_features(db: Session):
                 times_arr = [e.event_time if e.event_time.tzinfo else e.event_time.replace(tzinfo=timezone.utc) for e in curr_events]
                 t0 = times_arr[0]
                 xs = [(t - t0).total_seconds() for t in times_arr]
-                
+
                 x_bar = statistics.mean(xs)
                 y_bar = statistics.mean(y)
-                
+
                 num = sum((xi - x_bar) * (yi - y_bar) for xi, yi in zip(xs, y))
                 den = sum((xi - x_bar)**2 for xi in xs)
                 if den != 0:
@@ -119,6 +121,6 @@ def recompute_features(db: Session):
             )
             db.add(snapshot)
             snapshots_created += 1
-            
+
     db.commit()
     return snapshots_created

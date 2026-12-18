@@ -1,5 +1,5 @@
-import sys
 import os
+import sys
 
 sys.path.append(os.path.join(os.path.dirname(__file__), "api"))
 from manipulation_scorer import ManipulationScorer
@@ -14,7 +14,7 @@ for _ in range(3):
 print("Simulating Suspicious Agent: AGT-SUSPECT")
 # 15 proposals, avg size 4.0, 40% success
 for i in range(15):
-    scorer.log_proposal("AGT-SUSPECT", 4.0 + (i%3)*0.5, i%5 < 2) 
+    scorer.log_proposal("AGT-SUSPECT", 4.0 + (i%3)*0.5, i%5 < 2)
 
 print("Simulating Malicious Spam Agent: AGT-SPAM")
 # 40 proposals, avg size 15.0, 20% success

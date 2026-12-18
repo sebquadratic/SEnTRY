@@ -2,12 +2,9 @@
 Anti-Money Laundering (AML) Detection Module
 Scores addresses for on-chain topology risks and mixing patterns.
 """
-import random
-import hashlib
-from typing import Dict, Any, List
+from typing import Any, Dict, List
 
 from ..utils.scoring import score_to_label, score_to_severity
-from ..utils.io import get_utc_now
 
 
 class MoneyLaunderingDetector:
@@ -21,10 +18,10 @@ class MoneyLaunderingDetector:
         """
         Check if address matches known mixing service patterns.
         In production, this would query a blockchain analytics API.
-        
+
         Args:
             address: Ethereum address
-        
+
         Returns:
             True if likely a known mixer
         """
@@ -116,10 +113,10 @@ class MoneyLaunderingDetector:
     def generate_demo_addresses(self, count: int = 10) -> List[Dict[str, Any]]:
         """
         Generate demo address data for testing.
-        
+
         Args:
             count: Number of demo addresses
-        
+
         Returns:
             List of demo address dicts
         """
@@ -185,7 +182,7 @@ class MoneyLaunderingDetector:
                 "mixer_contact": False,
             },
         ]
-        
+
         addresses = []
         for i in range(min(count, len(samples))):
             sample = samples[i % len(samples)]

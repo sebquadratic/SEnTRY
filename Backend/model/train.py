@@ -1,20 +1,21 @@
 # Backend/model/train.py
 
+import os
+import pickle
+
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
 import torch
 import torch.nn as nn
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import pickle
-import os
 from dotenv import load_dotenv
 
 # Load env vars
 load_dotenv()
 
-from torch.utils.data import DataLoader, TensorDataset
-from sklearn.preprocessing import MinMaxScaler
 from autoencoder import Autoencoder
+from sklearn.preprocessing import MinMaxScaler
+from torch.utils.data import DataLoader, TensorDataset
 
 # -- Hyperparameters --
 INPUT_DIM   = 8
@@ -29,7 +30,7 @@ def load_data():
     use_real = os.getenv("USE_REAL_DATA", "False").lower() == "true"
     default_path = "../data/transactions_real.csv" if use_real else "../data/transactions.csv"
     path = os.getenv("DATA_PATH", default_path)
-    
+
     if not os.path.isabs(path):
         path = os.path.join(os.path.dirname(__file__), path)
 
@@ -99,7 +100,7 @@ def calculate_threshold(model, all_scaled, labels):
     normal_errors = errors[labels == 0]
     threshold = float(np.percentile(normal_errors, 95))
 
-    print(f"\nThreshold Calculation")
+    print("\nThreshold Calculation")
     print(f"Normal error - mean: {normal_errors.mean():.6f}")
     print(f"Anomaly threshold set at 95th percentile: {threshold:.6f}")
     return threshold

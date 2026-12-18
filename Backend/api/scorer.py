@@ -1,10 +1,11 @@
 # Backend/api/scorer.py
 
-import torch
-import pickle
-import numpy as np
-import sys
 import os
+import pickle
+import sys
+
+import numpy as np
+import torch
 from dotenv import load_dotenv
 
 # Load env vars

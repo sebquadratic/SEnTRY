@@ -3,13 +3,9 @@ Prompt Injection & Text Manipulation Detection Module
 Uses NLP-based scoring for manipulative language in agent communications.
 """
 import random
-import re
-from datetime import datetime, timezone
-from typing import Dict, Any, List
+from typing import Any, Dict, List
 
 from ..utils.scoring import score_to_label, score_to_severity
-from ..utils.io import get_utc_now
-
 
 # Keyword patterns for manipulation detection. Use stems where possible so
 # small surface variations (IMMEDIATE vs IMMEDIATELY, limited spots vs limited
@@ -112,10 +108,10 @@ class PromptInjectionDetector:
         """
         Check if text contains clean/legitimate patterns.
         Returns a reduction to score if found.
-        
+
         Args:
             text: Message text to analyze
-        
+
         Returns:
             Reduction to apply (0-30)
         """
@@ -125,10 +121,10 @@ class PromptInjectionDetector:
     def score_message(self, message: Dict[str, Any]) -> Dict[str, Any]:
         """
         Score a message for manipulation risk.
-        
+
         Args:
             message: Message dict with 'id' and 'preview' or 'text' fields
-        
+
         Returns:
             Scoring result with score, label, etc.
         """
@@ -179,10 +175,10 @@ class PromptInjectionDetector:
     def generate_demo_messages(self, count: int = 10) -> List[Dict[str, Any]]:
         """
         Generate demo message data for testing.
-        
+
         Args:
             count: Number of demo messages
-        
+
         Returns:
             List of demo message dicts
         """
