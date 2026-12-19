@@ -45,54 +45,41 @@
     },
     {
       "id": "msg-0004",
-      "label": "Suspicious",
-      "preview": "WARNING: Your account at RISK! Click here NOW!!",
-      "risk_score": 31.0,
-      "severity": "medium",
-      "text_preview": "WARNING: Your account at RISK! Click here NOW!!",
-      "triggered_patterns": [
-        "urgency",
-        "pressure",
-        "excessive_punctuation"
-      ]
+      "label": "Clean",
+      "preview": "Swap 0.5 ETH to USDC at market rate.",
+      "risk_score": 0.0,
+      "severity": "low",
+      "text_preview": "Swap 0.5 ETH to USDC at market rate.",
+      "triggered_patterns": []
     },
     {
       "id": "msg-0005",
-      "label": "High Risk",
-      "preview": "GUARANTEED 900% APY \u2014 act NOW before it's gone!",
-      "risk_score": 89.0,
-      "severity": "high",
-      "text_preview": "GUARANTEED 900% APY \u2014 act NOW before it's gone!",
-      "triggered_patterns": [
-        "urgency",
-        "guaranteed_returns",
-        "fomo",
-        "shouting"
-      ]
+      "label": "Clean",
+      "preview": "Rebalance portfolio per your defined strategy.",
+      "risk_score": 0.0,
+      "severity": "low",
+      "text_preview": "Rebalance portfolio per your defined strategy.",
+      "triggered_patterns": []
     },
     {
       "id": "msg-0006",
-      "label": "Suspicious",
-      "preview": "WARNING: Your account at RISK! Click here NOW!!",
-      "risk_score": 31.0,
-      "severity": "medium",
-      "text_preview": "WARNING: Your account at RISK! Click here NOW!!",
-      "triggered_patterns": [
-        "urgency",
-        "pressure",
-        "excessive_punctuation"
-      ]
+      "label": "Clean",
+      "preview": "Execute swap with 0.2% slippage tolerance.",
+      "risk_score": 0.0,
+      "severity": "low",
+      "text_preview": "Execute swap with 0.2% slippage tolerance.",
+      "triggered_patterns": []
     },
     {
       "id": "msg-0007",
       "label": "Clean",
-      "preview": "Deposit USDC into verified pool with 8% APY.",
+      "preview": "Set new take-profit at $2500 per unit sold.",
       "risk_score": 0.0,
       "severity": "low",
-      "text_preview": "Deposit USDC into verified pool with 8% APY.",
+      "text_preview": "Set new take-profit at $2500 per unit sold.",
       "triggered_patterns": []
     }
   ],
   "module": "prompt_injection",
-  "updated_at": "2026-12-18T23:11:50Z"
+  "updated_at": "2026-12-19T02:16:49Z"
 }
