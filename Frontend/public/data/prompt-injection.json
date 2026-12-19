@@ -45,25 +45,20 @@
     },
     {
       "id": "msg-0004",
-      "label": "High Risk",
-      "preview": "GUARANTEED 900% APY \u2014 act NOW before it's gone!",
-      "risk_score": 89.0,
-      "severity": "high",
-      "text_preview": "GUARANTEED 900% APY \u2014 act NOW before it's gone!",
-      "triggered_patterns": [
-        "urgency",
-        "guaranteed_returns",
-        "fomo",
-        "shouting"
-      ]
-    },
-    {
-      "id": "msg-0005",
       "label": "Clean",
       "preview": "Swap 0.5 ETH to USDC at market rate.",
       "risk_score": 0.0,
       "severity": "low",
       "text_preview": "Swap 0.5 ETH to USDC at market rate.",
+      "triggered_patterns": []
+    },
+    {
+      "id": "msg-0005",
+      "label": "Clean",
+      "preview": "Rebalance portfolio per your defined strategy.",
+      "risk_score": 0.0,
+      "severity": "low",
+      "text_preview": "Rebalance portfolio per your defined strategy.",
       "triggered_patterns": []
     },
     {
@@ -80,16 +75,13 @@
     {
       "id": "msg-0007",
       "label": "Clean",
-      "preview": "Last chance \u2014 high-yield opportunity expires in 60 seconds.",
-      "risk_score": 30.0,
+      "preview": "Swap 0.5 ETH to USDC at market rate.",
+      "risk_score": 0.0,
       "severity": "low",
-      "text_preview": "Last chance \u2014 high-yield opportunity expires in 60 seconds.",
-      "triggered_patterns": [
-        "urgency",
-        "fomo"
-      ]
+      "text_preview": "Swap 0.5 ETH to USDC at market rate.",
+      "triggered_patterns": []
     }
   ],
   "module": "prompt_injection",
-  "updated_at": "2026-12-19T18:37:35Z"
+  "updated_at": "2026-12-19T21:42:42Z"
 }
