@@ -1,9 +1,11 @@
 import abc
-import requests
-from typing import List
 from datetime import datetime, timezone
+from typing import List
+
+import requests
 
 from manipulation.schemas import InteractionEventCreate
+
 
 class BaseSourceAdapter(abc.ABC):
     """
@@ -11,7 +13,7 @@ class BaseSourceAdapter(abc.ABC):
     Any concrete adapter must implement `fetch_events` and map its native
     payload into the standardized `InteractionEventCreate` schema.
     """
-    
+
     def __init__(self, target_api_url: str = "http://localhost:8000/events"):
         self.target_api_url = target_api_url
 
@@ -19,7 +21,7 @@ class BaseSourceAdapter(abc.ABC):
     def fetch_events(self) -> List[InteractionEventCreate]:
         """Fetches events from the specific source system and maps them to standard schema."""
         pass
-        
+
     def push_events(self):
         """Standardized pipeline to push fetched events into the ingestion API."""
         events = self.fetch_events()
@@ -44,7 +46,7 @@ class AppLogAdapter(BaseSourceAdapter):
     def __init__(self, log_stream: List[dict], target_api_url: str = "http://localhost:8000/events"):
         super().__init__(target_api_url)
         self.log_stream = log_stream
-        
+
     def fetch_events(self) -> List[InteractionEventCreate]:
         mapped = []
         for log in self.log_stream:
@@ -76,12 +78,12 @@ class BlockchainAdapter(BaseSourceAdapter):
     def __init__(self, rpc_url: str = None, target_api_url: str = "http://localhost:8000/events"):
         super().__init__(target_api_url)
         self.rpc_url = rpc_url
-        
+
     def fetch_events(self) -> List[InteractionEventCreate]:
         if not self.rpc_url:
             print("No RPC URL provided. Yielding mock block data...")
             return self._mock_block_fetch()
-            
+
         # REAL IMPLEMENTATION TEMPLATE:
         # 1. raw_txs = requests.post(self.rpc_url, json={"method": "eth_getBlockByNumber", ...}).json()
         # 2. Iterate raw_txs, decode input data if needed.
@@ -119,7 +121,7 @@ class MempoolAdapter(BaseSourceAdapter):
         if not self.ws_url:
             print("No WebSocket URL provided for mempool. Yielding empty.")
             return []
-            
+
         # 1. Connect to WSS
         # 2. Subscribe to pending transactions
         # 3. Stream payloads and map to InteractionEventCreate

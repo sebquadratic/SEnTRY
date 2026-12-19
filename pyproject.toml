@@ -1,0 +1,53 @@
+[project]
+name = "sentry"
+version = "0.1.0"
+description = "SEnTRY monitoring pipeline and verification tooling"
+requires-python = ">=3.11"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+src = ["scripts", "Backend", "tests", ".cursor/skills/verify-sentry/scripts"]
+extend-exclude = [
+  "Frontend",
+  "Backend/manipulation/manipulation.db",
+]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "W", "C90", "I"]
+ignore = []
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.isort]
+known-first-party = ["scripts", "manipulation", "model"]
+
+[tool.ruff.lint.per-file-ignores]
+# These modules adjust sys.path or load dotenv before importing local packages.
+"Backend/api/main.py" = ["E402"]
+"Backend/api/scorer.py" = ["E402"]
+"Backend/manipulation/main.py" = ["E402"]
+"Backend/model/train.py" = ["E402"]
+"scripts/modules/transaction_anomaly.py" = ["E402"]
+"scripts/run_monitor.py" = ["E402"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+explicit_package_bases = true
+mypy_path = "."
+warn_unused_ignores = false
+check_untyped_defs = false
+no_implicit_optional = true
+files = [
+  "scripts",
+  "Backend/model",
+  "tests",
+  ".cursor/skills/verify-sentry/scripts",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

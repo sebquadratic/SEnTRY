@@ -13,6 +13,9 @@ venv/
 # Keeping Backend/data/ but ignoring history/stray root files
 Backend/data/manipulation_history.csv
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cursor/skills/verify-sentry/artifacts/
 
 # User-specific
 .gemini/

@@ -1,6 +1,6 @@
-import requests
-import json
 from datetime import datetime, timezone
+
+import requests
 
 API_URL = "http://localhost:8000"
 

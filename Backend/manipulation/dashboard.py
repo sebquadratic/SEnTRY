@@ -1,13 +1,16 @@
-import streamlit as st
+import os
+import sys
+
 import pandas as pd
 import plotly.express as px
-import sys
-import os
+import streamlit as st
+
 # Ensure the parent directory (Backend) is in the path
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from manipulation.database import engine
 import json
+
+from manipulation.database import engine
 
 st.set_page_config(page_title="Counter-Manipulator AI", layout="wide", page_icon="🛡️")
 
@@ -55,17 +58,17 @@ tab1, tab2, tab3 = st.tabs(["🚦 External Agents Overview", "📊 Feature Telem
 
 with tab1:
     st.subheader("Monitored Counterparties / Sources")
-    
+
     # We already sorted latest_scores by risk_score
     for idx, row in latest_scores.iterrows():
         with st.container():
             col1, col2, col3, col4, col5 = st.columns([2, 1, 1, 3, 1])
             col1.markdown(f"**Key:** `{row['source_key']}`<br/>**Type:** {row['source_type']}", unsafe_allow_html=True)
-            
+
             # Risk Score with color
             c = "#ff5252" if row['risk_score'] >= 70 else "#ffa400" if row['risk_score'] >= 35 else "#69f0ae"
             col2.markdown(f"<div style='font-size:1.8rem; color:{c};'>{row['risk_score']:.1f}</div>", unsafe_allow_html=True)
-            
+
             # Label Badge
             if row['risk_label'] == 'benign':
                 col3.markdown("<br/><span class='benign-badge'>BENIGN</span>", unsafe_allow_html=True)
@@ -73,33 +76,33 @@ with tab1:
                 col3.markdown("<br/><span class='suspicious-badge'>SUSPICIOUS</span>", unsafe_allow_html=True)
             else:
                 col3.markdown("<br/><span class='critical-badge'>MANUAL REVIEW</span>", unsafe_allow_html=True)
-                
+
             # Reason Chips
             reasons = []
             if isinstance(row['reason_codes_json'], str):
                 try:
                     reasons = json.loads(row['reason_codes_json'])
-                except:
+                except (json.JSONDecodeError, TypeError, ValueError):
                     pass
             chips_html = "".join([f"<span class='reason-chip'>{r}</span>" for r in reasons])
             col4.markdown(f"<br/>{chips_html if chips_html else '-'}", unsafe_allow_html=True)
-            
+
             # Detail Drawer Trigger (Expander)
             with st.expander("🔍 View Complete History & Events"):
                 st.caption(f"Last Evaluation: {row['as_of_time']}")
-                
+
                 c_history, c_events = st.columns(2)
-                
+
                 # Historic scores trend
                 source_scores = scores_df[scores_df['source_id'] == row['source_id']].sort_values(by='as_of_time')
                 if len(source_scores) > 1:
-                    fig = px.line(source_scores, x='as_of_time', y='risk_score', 
+                    fig = px.line(source_scores, x='as_of_time', y='risk_score',
                                   title="Risk Score Trajectory", markers=True, height=250)
                     fig.update_layout(margin=dict(l=0, r=0, t=30, b=0))
                     c_history.plotly_chart(fig, use_container_width=True)
                 else:
                     c_history.info("Not enough history for trend chart.")
-                    
+
                 # Recent raw events
                 source_events = events_df[events_df['source_id'] == row['source_id']].head(10)
                 if not source_events.empty:
@@ -107,12 +110,12 @@ with tab1:
                     c_events.dataframe(source_events[['event_time', 'event_type', 'proposal_size', 'success_flag', 'destination_address']], height=250)
                 else:
                     c_events.write("No raw events found.")
-            
+
         st.markdown("---")
 
 with tab2:
     st.subheader("Feature Snapshot Forensics")
-    
+
     # Sort sources by risk score for the selector, ensuring the highest risk is default
     # If no score exists (like for 0xabc123), it goes to the bottom
     source_options = latest_scores['source_key'].tolist()
@@ -124,15 +127,15 @@ with tab2:
 
     selected_source = st.selectbox("Inspect Source Key", options=source_options)
     s_id = sources_df[sources_df['source_key'] == selected_source].iloc[0]['id']
-    
+
     s_features = features_df[features_df['source_id'] == s_id].sort_values(by="as_of_time", ascending=False)
     if not s_features.empty:
         st.dataframe(s_features.head(50), use_container_width=True)
-        
+
         c1, c2 = st.columns(2)
         fig_vol = px.bar(s_features, x='as_of_time', y='interaction_count', color='window_name', title="Interaction Volume by Window")
         c1.plotly_chart(fig_vol, use_container_width=True)
-        
+
         fig_success = px.line(s_features, x='as_of_time', y='success_rate', color='window_name', markers=True, title="Success Rate Degradation")
         c2.plotly_chart(fig_success, use_container_width=True)
     else:

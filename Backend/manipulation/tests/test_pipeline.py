@@ -1,10 +1,12 @@
+from datetime import datetime, timezone
+
 import pytest
 from fastapi.testclient import TestClient
-from datetime import datetime, timezone
-from manipulation.main import app
-from manipulation.database import Base, engine, get_db
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
+
+from manipulation.database import Base, get_db
+from manipulation.main import app
 
 # 1. Setup Ephemeral SQLite Database for Testing
 SQLALCHEMY_DATABASE_URL = "sqlite:///./test_manipulation.db"

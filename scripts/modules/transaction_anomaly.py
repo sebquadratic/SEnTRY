@@ -2,16 +2,15 @@
 Transaction Anomaly Detection Module
 Uses PyTorch Autoencoder for behavioral pattern detection.
 """
-import os
-import sys
-import pickle
 import importlib
+import os
+import pickle
+import random
+import sys
+from typing import Any, Dict, List, Optional
+
 import numpy as np
 import torch
-import random
-from datetime import datetime, timezone
-from typing import Dict, Any, List
-from pathlib import Path
 
 # Add Backend path to import Autoencoder
 backend_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../Backend'))
@@ -22,11 +21,7 @@ try:
 except ImportError:
     Autoencoder = None
 
-from ..utils.scoring import (
-    load_pytorch_model, load_scaler, score_to_label, normalize_score, score_to_severity
-)
-from ..utils.io import get_utc_now
-
+from ..utils.scoring import score_to_label, score_to_severity
 
 MODEL_PATH = os.path.join(backend_path, 'data/saved_model.pth')
 SCALER_PATH = os.path.join(backend_path, 'data/scaler.pkl')
@@ -49,15 +44,15 @@ class TransactionAnomalyDetector:
     def __init__(self, use_model: bool = True):
         """
         Initialize detector.
-        
+
         Args:
             use_model: If True, load actual model. If False, use fallback scoring.
         """
         self.use_model = use_model and Autoencoder is not None
-        self.model = None
-        self.scaler = None
+        self.model: Optional[Any] = None
+        self.scaler: Optional[Any] = None
         self.threshold = 0.005
-        
+
         if self.use_model:
             self._load_model()
 
@@ -86,20 +81,23 @@ class TransactionAnomalyDetector:
                 return
 
             print("[Anomaly] Loading PyTorch Autoencoder...")
-            
+
             # Load checkpoint
             checkpoint = torch.load(MODEL_PATH, map_location='cpu')
             input_dim = checkpoint.get('input_dim', 8)
             self.threshold = checkpoint.get('threshold', 0.005)
-            
+
             # Load model
-            self.model = Autoencoder(input_dim=input_dim)
+            model_cls = Autoencoder
+            if model_cls is None:
+                raise RuntimeError("Autoencoder class is unavailable")
+            self.model = model_cls(input_dim=input_dim)
             self.model.load_state_dict(checkpoint['model_state_dict'])
             self.model.eval()
-            
+
             # Load scaler with compatibility fallback for older pickle module paths.
             self.scaler = self._load_scaler_with_compat(SCALER_PATH)
-            
+
             print(f"[Anomaly] Model loaded - threshold: {self.threshold:.6f}")
         except Exception as e:
             print(f"[Anomaly] Failed to load model: {e}")
@@ -184,7 +182,7 @@ class TransactionAnomalyDetector:
         """Compute reconstruction error from autoencoder."""
         if self.model is None:
             return 0.0
-        
+
         try:
             with torch.no_grad():
                 tensor = torch.FloatTensor(features_scaled)
@@ -233,39 +231,39 @@ class TransactionAnomalyDetector:
         Uses simple heuristics based on transaction features.
         """
         score = 0.0
-        
+
         # Large amounts increase risk
         amount = transaction.get('amount', 0)
         if amount > 10:
             score += 20
         elif amount > 5:
             score += 10
-        
+
         # New addresses increase risk
         if transaction.get('is_new_address', 0) > 0.5:
             score += 15
-        
+
         # High frequency increase risk
         freq = transaction.get('tx_frequency', 0)
         if freq > 10:
             score += 25
         elif freq > 5:
             score += 10
-        
+
         # Off-hours slightly increase risk
         hour = transaction.get('hour', 12)
         if hour < 6 or hour > 22:
             score += 5
-        
+
         return min(score, 100.0)
 
     def score_transaction(self, transaction: Dict[str, Any]) -> Dict[str, Any]:
         """
         Score a single transaction.
-        
+
         Args:
             transaction: Transaction data dict
-        
+
         Returns:
             Scoring result with score, label, etc.
         """
@@ -281,10 +279,10 @@ class TransactionAnomalyDetector:
         else:
             # Use fallback
             risk_score = self._fallback_score(transaction)
-        
+
         label = score_to_label(risk_score)
         severity = score_to_severity(risk_score)
-        
+
         return {
             "risk_score": round(risk_score, 2),
             "label": label,
@@ -330,10 +328,10 @@ class TransactionAnomalyDetector:
     def generate_demo_transactions(self, count: int = 10) -> List[Dict[str, Any]]:
         """
         Generate demo transaction data for testing.
-        
+
         Args:
             count: Number of demo transactions
-        
+
         Returns:
             List of demo transaction dicts
         """

@@ -1,10 +1,10 @@
 # Backend/data/ingest.py
 
 import os
-import requests
+from datetime import datetime
+
 import pandas as pd
-import numpy as np
-from datetime import datetime, timezone
+import requests
 from dotenv import load_dotenv
 
 # Load env vars
@@ -91,87 +91,90 @@ def fetch_eth_transfers(wallet_address):
 
     return combined
 
+def _token_type_for_asset(asset: str) -> int:
+    asset = (asset or "ETH").upper()
+    if asset == "ETH":
+        return 0
+    if asset in ("USDC", "USDT"):
+        return 1
+    if asset in ("DAI", "WBTC"):
+        return 2
+    return 3
+
+
+def _transfer_timestamp(tx) -> str | None:
+    if not isinstance(tx, dict):
+        return None
+    metadata = tx.get("metadata")
+    if not isinstance(metadata, dict):
+        return None
+    stamp = metadata.get("blockTimestamp")
+    return stamp if isinstance(stamp, str) else None
+
+
+def _recent_tx_count(transfers, index: int, current_ts: float) -> int:
+    recent_tx_count = 0
+    for previous in range(index - 1, -1, -1):
+        stamp = _transfer_timestamp(transfers[previous])
+        if stamp is None:
+            continue
+        prev_dt = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+        if current_ts - prev_dt.timestamp() <= 3600:
+            recent_tx_count += 1
+        else:
+            break
+    return recent_tx_count
+
+
 def process_transfers(transfers):
     """
     Transforms raw Alchemy transfers into the 8-feature schema.
     """
     transfers.sort(key=lambda x: int(x.get("blockNum", "0x0"), 16))
-    
+
     processed_data = []
     seen_destinations = set()
     last_tx_time = None
-    
+
     print(f"Processing {len(transfers)} transactions...")
 
     for i, tx in enumerate(transfers):
         try:
-            # Validate required fields
-            if not isinstance(tx, dict):
-                print(f"  Warning: tx {i} is not a dict: {type(tx)}")
+            stamp = _transfer_timestamp(tx)
+            if stamp is None:
+                print(f"  Warning: tx {i} missing or invalid metadata timestamp")
                 continue
-            if "metadata" not in tx or not isinstance(tx["metadata"], dict):
-                print(f"  Warning: tx {i} missing or invalid metadata field")
-                continue
-            if "blockTimestamp" not in tx["metadata"]:
-                print(f"  Warning: tx {i} missing blockTimestamp in metadata")
-                continue
-                
+
             value = float(tx.get("value", 0) or 0)
             to_addr = (tx.get("to") or "").lower()
-            ts_str = tx["metadata"]["blockTimestamp"]
-            dt = datetime.fromisoformat(ts_str.replace("Z", "+00:00"))
+            dt = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
             current_ts = dt.timestamp()
-            
-            amount = value
-            asset = (tx.get("asset") or "ETH").upper()
-            if asset == "ETH":
-                token_type = 0
-            elif asset in ("USDC", "USDT"):
-                token_type = 1
-            elif asset in ("DAI", "WBTC"):
-                token_type = 2
-            else:
-                token_type = 3
-            hour = dt.hour
-            day_of_week = dt.weekday()
-            gas_fee = 0.0005
-            
+
             is_new_address = 1 if to_addr not in seen_destinations else 0
             seen_destinations.add(to_addr)
-            
+
             if last_tx_time is None:
                 time_since_last_tx = 3600
             else:
                 time_since_last_tx = int(current_ts - last_tx_time)
             last_tx_time = current_ts
-            
-            recent_tx_count = 0
-            for j in range(i-1, -1, -1):
-                if "metadata" not in transfers[j] or "blockTimestamp" not in transfers[j]["metadata"]:
-                    continue
-                prev_dt = datetime.fromisoformat(transfers[j]["metadata"]["blockTimestamp"].replace("Z", "+00:00"))
-                if current_ts - prev_dt.timestamp() <= 3600:
-                    recent_tx_count += 1
-                else:
-                    break
-            tx_frequency = recent_tx_count
-            
+
             processed_data.append({
-                "amount":             amount,
-                "token_type":         token_type,
-                "hour":               hour,
-                "day_of_week":        day_of_week,
-                "gas_fee":            gas_fee,
+                "amount":             value,
+                "token_type":         _token_type_for_asset(tx.get("asset") or "ETH"),
+                "hour":               dt.hour,
+                "day_of_week":        dt.weekday(),
+                "gas_fee":            0.0005,
                 "is_new_address":     is_new_address,
                 "time_since_last_tx": time_since_last_tx,
-                "tx_frequency":       tx_frequency,
+                "tx_frequency":       _recent_tx_count(transfers, i, current_ts),
                 "label":              0
             })
-            
+
         except Exception as e:
             print(f"  Warning: Failed to process tx {i}: {e}")
             continue
-            
+
     df = pd.DataFrame(processed_data)
     print(f"Processed transactions retained: {len(df)}")
     return df
@@ -186,7 +189,7 @@ if __name__ == "__main__":
         exit(1)
     if not TARGET_WALLET:
         exit(1)
-        
+
     try:
         raw_transfers = fetch_eth_transfers(TARGET_WALLET)
         print(f"Total raw transfers fetched: {len(raw_transfers)}")

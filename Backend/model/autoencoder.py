@@ -3,10 +3,11 @@
 import torch
 import torch.nn as nn
 
+
 class Autoencoder(nn.Module):
     """
     A simple autoencoder for transaction anomaly detection.
-    
+
     Architecture:
     Input (8 features)
         → Encoder Layer 1 (8 → 16)
@@ -15,7 +16,7 @@ class Autoencoder(nn.Module):
         → Decoder Layer 1 (4 → 8)
         → Decoder Layer 2 (8 → 16)
         → Output          (16 → 8)
-    
+
     The bottleneck forces the model to compress the transaction
     into 4 numbers — learning only the most important patterns.
     """

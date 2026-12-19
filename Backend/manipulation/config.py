@@ -1,5 +1,7 @@
 import os
+
 from pydantic_settings import BaseSettings
+
 
 class Settings(BaseSettings):
     app_name: str = "Behavior-Based Manipulation Scoring API"

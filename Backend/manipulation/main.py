@@ -1,9 +1,10 @@
-from fastapi import FastAPI, Depends, HTTPException
-from sqlalchemy.orm import Session
+
+from fastapi import Depends, FastAPI, HTTPException
 from sqlalchemy import text
-from typing import List
-from manipulation.database import engine, Base, get_db
+from sqlalchemy.orm import Session
+
 from manipulation import models, schemas
+from manipulation.database import Base, engine, get_db
 
 # Initialize Database on startup
 Base.metadata.create_all(bind=engine)
@@ -52,7 +53,7 @@ def create_event(event_in: schemas.InteractionEventCreate, db: Session = Depends
     db.add(db_event)
     db.commit()
     db.refresh(db_event)
-    
+
     return {"status": "success", "event_id": db_event.id}
 
 @app.get("/events")
@@ -71,6 +72,7 @@ def list_events(limit: int = 50, db: Session = Depends(get_db)):
 
 from manipulation.feature_engine import recompute_features
 
+
 @app.post("/features/recompute")
 def post_recompute_features(db: Session = Depends(get_db)):
     """Triggers the rolling window aggregation to compute feature snapshots."""
@@ -83,11 +85,11 @@ def get_latest_features(source_key: str, db: Session = Depends(get_db)):
     source = db.query(models.Source).filter(models.Source.source_key == source_key).first()
     if not source:
         raise HTTPException(status_code=404, detail="Source not found")
-        
+
     snapshots = db.query(models.SourceFeatureSnapshot).filter(
         models.SourceFeatureSnapshot.source_id == source.id
     ).order_by(models.SourceFeatureSnapshot.as_of_time.desc()).limit(4).all()
-    
+
     return {
         "source_key": source_key,
         "snapshots": [
@@ -102,8 +104,9 @@ def get_latest_features(source_key: str, db: Session = Depends(get_db)):
         ]
     }
 
-from manipulation.scoring_engine import score_all_sources
 from manipulation.alert_engine import generate_alerts
+from manipulation.scoring_engine import score_all_sources
+
 
 @app.post("/scoring/run")
 def post_run_scoring(window: str = "1h", db: Session = Depends(get_db)):
@@ -111,7 +114,7 @@ def post_run_scoring(window: str = "1h", db: Session = Depends(get_db)):
     count = score_all_sources(db, window_name=window)
     alerts_created = generate_alerts(db)
     return {
-        "status": "success", 
+        "status": "success",
         "scored_sources_count": count,
         "alerts_generated": alerts_created
     }
@@ -122,9 +125,9 @@ def get_alerts(limit: int = 50, status: str = "open", db: Session = Depends(get_
     query = db.query(models.Alert)
     if status != "all":
          query = query.filter(models.Alert.status == status)
-         
+
     alerts = query.order_by(models.Alert.created_at.desc()).limit(limit).all()
-    
+
     return [{
         "id": a.id,
         "source_id": a.source_id,
@@ -138,17 +141,18 @@ def get_alerts(limit: int = 50, status: str = "open", db: Session = Depends(get_
 
 from manipulation.ml_classifier import predict as predict_ml
 
+
 @app.get("/scoring/{source_key}")
 def get_latest_score(source_key: str, db: Session = Depends(get_db)):
     """Fetch the latest risk score and reason codes for a given source key."""
     source = db.query(models.Source).filter(models.Source.source_key == source_key).first()
     if not source:
         raise HTTPException(status_code=404, detail="Source not found")
-        
+
     score = db.query(models.SourceRiskScore).filter(
         models.SourceRiskScore.source_id == source.id
     ).order_by(models.SourceRiskScore.as_of_time.desc()).first()
-    
+
     if not score:
         return {"status": "no_score_available"}
 
@@ -157,9 +161,9 @@ def get_latest_score(source_key: str, db: Session = Depends(get_db)):
         models.SourceFeatureSnapshot.source_id == source.id,
         models.SourceFeatureSnapshot.window_name == score.window_name
     ).order_by(models.SourceFeatureSnapshot.as_of_time.desc()).first()
-    
+
     ml_label = predict_ml(snapshot) if snapshot else "N/A"
-        
+
     return {
         "source_key": source_key,
         "risk_score": score.risk_score,

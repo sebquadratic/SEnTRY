@@ -1,7 +1,8 @@
-import time
 import random
-import requests
+import time
 from datetime import datetime, timezone
+
+import requests
 
 API_URL = "http://localhost:8000"
 
@@ -32,23 +33,23 @@ PROFILES = {
 def simulate_events(duration_seconds=30):
     print(f"Starting simulation for {duration_seconds} seconds...")
     start_time = time.time()
-    
+
     # Initialize tracking state
     sources = {
         "0x_Alice_Benign": {"profile": "benign", "next_time": start_time},
         "0x_Bob_Suspicious": {"profile": "suspicious", "next_time": start_time},
         "0x_Eve_Hacker": {"profile": "manual_review", "next_time": start_time}
     }
-    
+
     events_sent = 0
-    
+
     while time.time() - start_time < duration_seconds:
         now = time.time()
         for src_key, data in sources.items():
             if now >= data["next_time"]:
                 prof_name = data["profile"]
                 prof = PROFILES[prof_name]
-                
+
                 # Formulate dynamic event
                 ev = {
                     "source_key": src_key,
@@ -63,7 +64,7 @@ def simulate_events(duration_seconds=30):
                         "generated_agent": "simulator_engine"
                     }
                 }
-                
+
                 # Emit through standard ingestion pipeline
                 try:
                     res = requests.post(f"{API_URL}/events", json=ev)
@@ -73,13 +74,13 @@ def simulate_events(duration_seconds=30):
                 except requests.exceptions.ConnectionError:
                     print("Connection error: API server not running.")
                     return
-                
+
                 # Schedule next event for this specific source
                 delay = random.uniform(prof["rate_range_seconds"][0], prof["rate_range_seconds"][1])
                 data["next_time"] = now + delay
-                
+
         time.sleep(0.02) # Prevent CPU spinning
-        
+
     print(f"\\nSimulation completed. Distributed {events_sent} synthetic events.")
 
 if __name__ == "__main__":

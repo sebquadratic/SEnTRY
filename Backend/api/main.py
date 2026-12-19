@@ -1,14 +1,13 @@
 # Backend/api/main.py
 
+import os
+
+import pandas as pd
+import uvicorn
+from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-import uvicorn
-from dotenv import load_dotenv
-import os
-import traceback
-import pandas as pd
-import random
 
 # Load env vars
 load_dotenv()
@@ -18,8 +17,8 @@ import logging
 # Setup logging
 logging.basicConfig(filename="api_errors.log", level=logging.ERROR)
 
-from scorer import AnomalyScorer
 from manipulation_scorer import ManipulationScorer
+from scorer import AnomalyScorer
 
 # --- FastAPI app ---
 app = FastAPI(
@@ -93,7 +92,7 @@ def score_batch(transactions: list[Transaction]):
         return {"results": results, "count": len(results)}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
-    
+
 @app.get("/api/anomaly/random")
 def get_random_transactions():
     try:
@@ -106,7 +105,7 @@ def get_random_transactions():
 
         df = pd.read_csv(path)
         sample = df.drop(columns=["label"]).sample(n=min(5, len(df))).to_dict(orient="records")
-        
+
         results = []
         for i, tx in enumerate(sample):
             score_result = scorer.score(tx)
@@ -120,7 +119,7 @@ def get_random_transactions():
                 "label":                score_result["label"],
                 "reconstruction_error": score_result["reconstruction_error"],
             })
-        
+
         return {"transactions": results, "count": len(results)}
     except Exception as e:
         logging.error(f"ERROR in /api/anomaly/random: {e}", exc_info=True)
