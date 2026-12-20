@@ -1,46 +1,26 @@
 {
   "alerts": [
     {
-      "description": "Transaction tx_1476 flagged as anomalous (score: 81.49)",
-      "id": "txm-tx_1476-20261219T214242Z",
+      "description": "Message contains manipulative patterns (score: 98.0)",
+      "id": "inj-msg-0006-20261220T001149Z",
       "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 81.49,
+      "module": "prompt_injection",
+      "score": 98.0,
       "severity": "high",
-      "timestamp": "2026-12-19T21:42:42Z",
-      "title": "Anomalous Transaction Behavior"
+      "timestamp": "2026-12-20T00:11:49Z",
+      "title": "Manipulative Communication Detected"
     },
     {
-      "description": "Transaction tx_1714 flagged as anomalous (score: 80.06)",
-      "id": "txm-tx_1714-20261219T214242Z",
+      "description": "Message contains manipulative patterns (score: 89.0)",
+      "id": "inj-msg-0007-20261220T001149Z",
       "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 80.06,
+      "module": "prompt_injection",
+      "score": 89.0,
       "severity": "high",
-      "timestamp": "2026-12-19T21:42:42Z",
-      "title": "Anomalous Transaction Behavior"
-    },
-    {
-      "description": "Transaction tx_1738 flagged as anomalous (score: 81.81)",
-      "id": "txm-tx_1738-20261219T214242Z",
-      "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 81.81,
-      "severity": "high",
-      "timestamp": "2026-12-19T21:42:42Z",
-      "title": "Anomalous Transaction Behavior"
-    },
-    {
-      "description": "Transaction tx_1759 flagged as anomalous (score: 81.6)",
-      "id": "txm-tx_1759-20261219T214242Z",
-      "label": "High Risk",
-      "module": "transaction_anomaly",
-      "score": 81.6,
-      "severity": "high",
-      "timestamp": "2026-12-19T21:42:42Z",
-      "title": "Anomalous Transaction Behavior"
+      "timestamp": "2026-12-20T00:11:49Z",
+      "title": "Manipulative Communication Detected"
     }
   ],
-  "new_alert_count": 4,
-  "updated_at": "2026-12-19T21:42:42Z"
+  "new_alert_count": 2,
+  "updated_at": "2026-12-20T00:11:49Z"
 }
